@@ -249,67 +249,46 @@ div {
 	var index = 0;
 	var task = [function(c) {
 		c.innerHTML = '<div class="txt"><p>屏幕色阶，灰阶，亮点，暗点，色点测试</p><p>按F11全屏，点击左键继续，右键返回</p></div>';
-		c.title = "如果测试中有错位显示，请更新使用最新版浏览器";
 	}, function(c) {
 		c.innerHTML = drawColorV();
-		c.title = index + ", 竖向RGB-CMY环16色阶测试";
 	}, function(c) {
 		c.innerHTML = drawColorH();
-		c.title = index + ", 横向RGB-CMY环16色阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("R");
-		c.title = index + ", R阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("G");
-		c.title = index + ", G阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("B");
-		c.title = index + ", B阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("C");
-		c.title = index + ", C阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("M");
-		c.title = index + ", M阶测试";
 	}, function(c) {
 		c.innerHTML = drawColor("Y");
-		c.title = index + ", Y阶测试";
 	}, function(c) {
 		c.innerHTML = drawGrayV();
-		c.title = index + ", 竖向16灰阶测试";
 	}, function(c) {
 		c.innerHTML = drawGrayH();
-		c.title = index + ", 横向16灰阶测试";
 	}, function(c) {
 		c.innerHTML = drawGrid(16);
-		c.title = index + ", 256灰阶测试";
 	}, function(c) {
 		c.innerHTML = drawGrid(32);
-		c.title = index + ", 1024灰阶测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#000000;"></div>';
-		c.title = index + ", 纯黑亮点色点测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#ffffff;"></div>';
-		c.title = index + ", 纯白暗点色点测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#ff0000;"></div>';
-		c.title = index + ", 纯红R测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#00ff00;"></div>';
-		c.title = index + ", 纯绿G测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#0000ff;"></div>';
-		c.title = index + ", 纯蓝B测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#00ffff;"></div>';
-		c.title = index + ", 纯青C测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#ff00ff;"></div>';
-		c.title = index + ", 纯洋M测试";
 	}, function(c) {
 		c.innerHTML = '<div style="background-color:#ffff00;"></div>';
-		c.title = index + ", 纯黄Y测试";
 	}];
 	function next() {
 		var c = document.getElementById("container");
@@ -319,7 +298,6 @@ div {
 			index++;
 		} else {
 			c.innerHTML = '<div class="txt"><p>测试完成，点击返回</p><p><a href="https://github.com/cenfun/" target="_blank">@cenfun</a></p></div>';
-			c.title = "";
 			index = 0;
 		}
 	}
